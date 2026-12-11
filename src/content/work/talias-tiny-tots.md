@@ -1,36 +1,38 @@
 ---
 title: Talia's Tiny Tots
-showcasePriority: 10
-publishDate: 2024-03-02 00:00:00
-img: https://res.cloudinary.com/dqlpq0s6t/image/upload/v1737760196/personal_website_MK2/talias_tiny_tots_website_homepage_wjtjyj_yd3xzr.png
-img_alt: Screenshot of Talia's Tiny Tots website
+showcasePriority: 3
+publishDate: 2026-12-10 00:00:00
+img: https://res.cloudinary.com/dqlpq0s6t/image/upload/v1796953678/personal_website_MK2/v2_main.png
+img_alt: Homepage of the Talia's Tiny Tots daycare website
 description: |
-  A temporary landing page for Talia's Tiny Tots daycare with plans for expanded functionality, including an admin portal and availability tracking.
+  A licensed in-home daycare website for the local area, redesigned for local search and mobile, with an admin portal and availability tracking planned next.
 tags:
   - HTML5
   - CSS3
   - JavaScript
+  - SEO
+  - Netlify
 websiteUrl: https://taliastinytots.com/
-githubUrl: https://github.com/lost-boys-technologies/talias-tiny-tots
+githubUrl: https://github.com/kenhoward/talias-tiny-tots
 ---
 
 ## Talia's Tiny Tots
-### A Growing Daycare Platform
+### A Local Daycare, Built to Be Found
 
-Talia’s Tiny Tots is an **in-home daycare** run by my wife, and I built this **temporary landing page** to serve as the business's online presence while planning a more **feature-rich platform** for the future.
+Talia's Tiny Tots is a state-licensed **in-home daycare** serving our local area, run by my wife, Natalia. The first version was a quick placeholder. This redesign, which we wrote together, turns it into a site that helps local parents **find the daycare, understand it quickly, and reach out from their phones**.
 
-### **Current Website**
-The current website is a **simple, customized landing page** that includes:
-- **Basic business information** for potential clients.
-- **Quick links to social media and contact details.**
-- **A professional and approachable design** using **Next.js, Tailwind CSS, and TypeScript**.
+### **What Changed**
+- **Local SEO:** Structured data for a childcare business and its FAQ (Schema.org `ChildCare` and `FAQPage`), with hours, age range and the area it serves, so it can show up in "daycare near me" searches.
+- **Search & social basics:** A canonical URL, meta descriptions, Open Graph and Twitter preview cards, a sitemap and `robots.txt`.
+- **Clearer content:** The page now answers parents' first questions up front: ages, hours, location, licensing, meals, subsidy and bilingual care. A FAQ covers the rest.
+- **Lightweight and fast:** A single static page with no framework, deployed through Netlify.
 
-### **Future Plans & Functionality**
-Beyond the current landing page, I am planning to develop a **full-fledged daycare management system** with:
-- **Admin Portal**: A secure login for daycare staff to manage enrollment.
-- **Availability Tracker**: A system for tracking openings based on child ages, end dates, and limited infant slots.
-- **Parent Dashboard**: A way for parents to view real-time availability and updates.
+### **Mobile-First Experience**
+Most parents find a daycare on their phone, so the layout is built for small screens first, with **one-tap call and text buttons** for scheduling a tour.
 
----
+![Mobile view of the Talia's Tiny Tots website](https://res.cloudinary.com/dqlpq0s6t/image/upload/v1796953825/personal_website_MK2/v2_mobile_optimized.png)
 
-This initial site was a **fast and efficient deployment**, but future iterations will expand upon it to provide a **scalable and functional platform** for daycare operations.
+### **What's Next**
+- **Admin Portal:** A secure login where Natalia can manage enrollment and open spots.
+- **Schedule-Based Availability:** Parents need different arrangements, like 3 days a week, part-time or full-time. Parents will be able to see which openings fit their schedule before they call.
+- **Infant & Age Tracking:** Openings that account for child ages, end dates and the limited number of infant spots.
