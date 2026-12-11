@@ -1,6 +1,6 @@
 ---
 title: My Retro Site
-showcasePriority: 3
+showcasePriority: 6
 publishDate: 2026-04-20 00:00:00
 img: https://res.cloudinary.com/dqlpq0s6t/image/upload/v1776738684/retro_landing_page_em3z48.png
 img_alt: Screenshot of my Retro Site homepage with animated GIFs, marquee banners, and a repeating blue patterned background
